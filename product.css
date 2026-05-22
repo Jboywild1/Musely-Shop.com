@@ -1,0 +1,304 @@
+
+button{
+  cursor: pointer;
+}
+
+
+.dashboard{  
+  color: white;
+  height: 70vh;
+  border-radius: .4em;
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-image: url(./Third-slideJPG.jpeg);
+}
+
+.currency{
+  height: 5vh;
+}
+
+.dashboard h1{
+  font-size: 3em;
+}
+
+.product{
+  justify-content: center;
+}
+
+.product-card{
+  text-align: center;
+}
+
+.collections{
+  padding: 4em 0em;
+}
+
+.collection-text-div{
+  display: flex;
+  justify-content: center;
+}
+
+@media screen and (max-width: 1000px) {
+
+  .slidess{
+    width: 40vw;
+  }
+
+
+  .sign-img{
+    width: 20vw;
+  }
+
+  .sign-img2{
+    width: 20vw;
+  }
+
+  .sample{
+    width: 21.5vw;
+    height: 14.3em;
+  }
+
+
+  .product-card{
+    gap: .5em;
+    height: 23em;
+  }
+
+  .sample-chrome{
+    width: 19vw;
+    height: 14em;
+  }
+
+  .products btn{
+    padding: .3em .6em;
+  }
+  
+}
+
+@media screen and (max-width: 870px) {
+  .sample-chrome{
+    width: 22.5vw;
+    height: 13em;
+  }
+
+  .products h1{
+    font-size: 1.6em;
+  }
+
+
+  .grid-container{
+    text-align: center;
+  }
+
+  .grid-container button{
+    padding: .2em .5em;
+  }
+
+  .btn-flex{
+    gap: .5em;
+  }
+}
+
+@media screen and (max-width: 830px) {
+  .productss button{
+    font-size: .7em;
+  }
+  
+}
+
+@media screen and (max-width: 750px) {
+
+  .sign-img{
+    display: none;
+  }
+
+  .sign-img2{
+    width: 38vw;
+  }
+
+  .sample{
+    width: 29.5vw;
+    height: 14.3em;
+  }
+
+  .sample-chrome{
+    width: 27vw;
+  }
+
+  .grid-container{
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .product-img{
+    width: 30vw;
+    height: 40vh;
+    border-radius: .6em;
+  }
+
+  .productss button{
+    font-size: .6em;
+  }
+}
+
+
+@media screen and (max-width: 710px) {
+  .productss button{
+    font-size: .5em;
+  }
+
+  .productss img{
+    width: 17vw;
+  }
+  
+}
+
+
+@media screen and (max-width: 560px) {
+  .dashboard{
+    color: white;
+    height: 70vh;
+    border-radius: .4em;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-image: url(./first-slide.JPG);
+  }
+
+  /* .dash-second{
+    display: none;
+  } */
+
+  .seen{
+    width: 13vw;
+    height: 7vh;
+    display: inline-block;
+    position: relative;
+    font-weight: bold;
+    transition: background-color 0.5s;
+  }
+
+  .seen:hover{
+    cursor: pointer;
+    border-radius: .4em;
+    background-color: white;
+  }
+
+  .seen:active .dash-second{
+    display: block;
+    color: black;
+    cursor: pointer;
+  }
+
+  .dash-second{
+    border-radius: .4em;
+    display: none;
+    position: absolute;
+    gap: .8em;
+    font-size: 1em;
+    padding: 1em 1em;
+    bottom: -11.3em;
+    left: -1em;
+    color: black;
+    background-color: white;
+    font-weight: bold;
+    z-index: 3;
+    
+  }
+
+  .container{
+    display: none;
+  }
+
+  input::placeholder{
+    font-size: .8em;
+  }
+
+  .sample{
+    width: 35.8vw;
+    height: 14.3em;
+  }
+
+  .sample-chrome{
+    width: 35vw;
+    height: 14.3em;
+  }
+
+  .grid-container{
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .product-img{
+    width: 30vw;
+  }
+
+  .grid-container img{
+    width: 23vw;
+    height: 40vh;
+    border-radius: .6em;
+  }
+
+  .products h1{
+    font-size: 1.2em;
+  }
+
+  /* .products button{
+    padding: .2em .5em;
+  } */
+/* 
+  .btn-flex button{
+    font-size: .5em;
+    padding: .2em .8em;
+  } */
+
+  .productss button{
+    width: 8vw;
+  }
+
+  .flex-btn2{
+    display: none;
+  }
+
+  .btn-flex{
+    justify-content: none;
+  }
+
+  .productss button{
+    width: 14vw;
+    border: none;
+    cursor: pointer;
+    font-size: .75em;
+    padding: .3em .4em;
+    border-radius: .4em;
+    background-color: whitesmoke;
+    transition: background-color .5s,;
+  }
+
+  .productss button:hover{
+    background-color: wheat;
+    transition: background-color .5s, border .3s;
+  }
+
+  .productss button:active{
+    border: 1px solid white;
+    background-color: brown;
+  }
+
+  .productss img{
+    width: 22vw;
+  }
+
+  
+}
+
+@media screen and (max-width: 520px) {
+
+  .productss img{
+    width: 25vw;
+  }
+
+  .productss h3{
+    width: 20vw;
+  }
+}
+
